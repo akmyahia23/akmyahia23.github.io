@@ -140,7 +140,7 @@ main p { margin: 0 0 1rem; max-width: 44rem; }
 /* Timeline (experience, education) */
 .timeline { list-style: none; padding: 0; margin: 0; max-width: 46rem; }
 .timeline li {
-  display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1rem;
+  display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 1rem;
   padding: 0.7rem 0; border-top: 1px solid var(--rule);
 }
 .timeline li:first-child { border-top: 0; padding-top: 0.2rem; }
